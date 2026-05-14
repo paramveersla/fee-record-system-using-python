@@ -1,0 +1,2 @@
+student 1 : 500
+student 2  : 500
